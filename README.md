@@ -1,4 +1,7 @@
 # Desecrating the Sacred Official Repository 🦬
+
+[![Deploy to xmit](https://github.com/adamdjbrett/desecratingthesacred.com/actions/workflows/xmit-deploy.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/desecratingthesacred.com/actions/workflows/xmit-deploy.yml)
+
 Based on [Startboot Strap's Grayscale Theme](https://github.com/adamdjbrett/startbootstrap-grayscale)
 
 ## Changes Needed
@@ -26,3 +29,5 @@ Based on [Startboot Strap's Grayscale Theme](https://github.com/adamdjbrett/star
 #### Home Page
 
 To update home page open on `content/index.md`
+
+Thanks to [xmit.co](https://xmit.co) for hosting.
